@@ -1,70 +1,112 @@
-# Getting Started with Create React App
+# 🚆 Interactive Math Visualizer
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=00C3FF&center=true&vCenter=true&width=600&lines=Visualize+Math+Like+Never+Before;Interactive+Simulations;Learn+by+Seeing+and+Doing" />
+</p>
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+<p align="center">
+  <img src="https://img.shields.io/badge/React.js-Frontend-blue?style=for-the-badge&logo=react"/>
+  <img src="https://img.shields.io/badge/p5.js-Canvas-orange?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Chart.js-Graphs-yellow?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Vercel-Deployed-black?style=for-the-badge&logo=vercel"/>
+</p>
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🌐 Live Demo
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+🔗 **https://math-visualizer-3970ez2v3-vikaskumar098s-projects.vercel.app/**
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🎥 Demo Preview
 
-### `npm run build`
+<p align="center">
+  <img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="600"/>
+</p>
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🎯 Problem
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+> Math word problems are hard to imagine…
 
-### `npm run eject`
+❌ Text-only explanation
+❌ No real understanding
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 💡 Solution
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+✨ Convert text → animation
+✨ Make math interactive
+✨ Learn by visualization
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+## ⚡ Features
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+🚆 Real-time Train Simulation
+🎮 Interactive Sliders (Speed Control)
+📊 Live Graph (Distance vs Time)
+🧠 Smart Input Parsing
+📘 Step-by-step Solution
+⏯ Play / Pause + Reset
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## 🧠 How It Works
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"/>
+</p>
 
-### Analyzing the Bundle Size
+```mermaid
+graph LR
+A[User Input] --> B[Parser]
+B --> C[Data Model]
+C --> D[Animation Engine]
+C --> E[Graph Engine]
+D --> F[Visualization]
+E --> F
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## 🛠 Tech Stack
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+* ⚛️ React.js
+* 🎨 p5.js (Canvas)
+* 📊 Chart.js
+* 🌐 Vercel
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 🚀 Future Scope
 
-### Deployment
+* 🤖 AI NLP Parsing
+* 📱 Mobile Version
+* 📚 Multi-topic support
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+---
 
-### `npm run build` fails to minify
+## 👨‍💻 Developer
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Vikas Kumar** 🚀
+
+---
+
+## ⭐ Support
+
+If you like this project:
+
+⭐ Star the repo
+📢 Share it
+
+---
+
+## 🔥 Tagline
+
+> ✨ “Don’t just solve math… see it happen.”
