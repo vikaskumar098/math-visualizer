@@ -25,7 +25,7 @@ const Graph = ({ speedA, speedB, distance }) => {
 
   for (let t = 0; t <= time; t += time / 10) {
     labels.push(t.toFixed(1));
-    dataPoints.push(Math.max(0, distance - relativeSpeed * t)); // ✅ no negative
+    dataPoints.push(Math.max(0, distance - relativeSpeed * t));
   }
 
   const data = {
@@ -34,8 +34,8 @@ const Graph = ({ speedA, speedB, distance }) => {
       {
         label: "📉 Distance vs Time",
         data: dataPoints,
-        borderColor: "#00c3ff", // ✅ premium look
-        tension: 0.4, // smooth curve
+        borderColor: "#00c3ff",
+        tension: 0.4,
       },
     ],
   };
@@ -74,7 +74,13 @@ const Graph = ({ speedA, speedB, distance }) => {
   };
 
   return (
-    <div style={{ background: "#1e1e1e", padding: "10px", borderRadius: "10px" }}>
+    <div
+      style={{
+        background: "#1e1e1e",
+        padding: "15px",
+        borderRadius: "12px",
+      }}
+    >
       <Line data={data} options={options} />
     </div>
   );

@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import Canvas from "./components/Canvas";
 import Controls from "./components/Controls";
 import Graph from "./components/Graph";
+import Card from "./components/Card"; // ✅ correct place
 
 function App() {
   const [speedA, setSpeedA] = useState(60);
@@ -14,86 +15,86 @@ function App() {
   return (
     <div
       style={{
-        textAlign: "center",
-        background: "#121212",
-        color: "white",
         minHeight: "100vh",
+        background: "linear-gradient(135deg, #0f2027, #203a43, #2c5364)",
+        color: "white",
         padding: "20px",
-        fontFamily: "Arial",
+        fontFamily: "Poppins, sans-serif",
+        textAlign: "center",
       }}
     >
-      <h1>🚆 Interactive Math Visualizer</h1>
+      {/* 🔥 HEADER */}
+      <h1 style={{ fontSize: "2.5rem", marginBottom: "10px" }}>
+        🚆 Interactive Math Visualizer
+      </h1>
 
-      {/* 🧠 INPUT BOX */}
-      <textarea
-        placeholder="Example: Train A 60 km/h, Train B 80 km/h, distance 700 km"
-        style={{
-          width: "80%",
-          height: "80px",
-          margin: "20px",
-          padding: "12px",
-          borderRadius: "10px",
-          border: "none",
-          fontSize: "16px",
-        }}
-        onChange={(e) => {
-          const text = e.target.value.toLowerCase();
+      <p style={{ color: "#ccc" }}>
+        Visualize, interact, and understand math like never before
+      </p>
 
-          if (text.includes("train")) {
+      {/* 🧠 INPUT */}
+      <Card>
+        <textarea
+          placeholder="Example: Train A 60 km/h, Train B 80 km/h"
+          style={{
+            width: "90%",
+            height: "80px",
+            padding: "12px",
+            borderRadius: "10px",
+            border: "none",
+            fontSize: "16px",
+          }}
+          onChange={(e) => {
+            const text = e.target.value.toLowerCase();
+
             const a = text.match(/a.*?(\\d+)/)?.[1];
             const b = text.match(/b.*?(\\d+)/)?.[1];
 
             if (a) setSpeedA(Number(a));
             if (b) setSpeedB(Number(b));
-          }
-        }}
-      />
+          }}
+        />
+      </Card>
 
       {/* 🎬 ANIMATION */}
-      <Canvas
-        speedA={speedA}
-        speedB={speedB}
-        distance={distance}
-        isRunning={isRunning}
-      />
+      <Card>
+        <Canvas
+          speedA={speedA}
+          speedB={speedB}
+          distance={distance}
+          isRunning={isRunning}
+        />
+      </Card>
 
-      {/* 📊 GRAPH (NEW) */}
-      <div style={{ width: "70%", margin: "auto", marginTop: "20px" }}>
+      {/* 📊 GRAPH */}
+      <Card>
         <Graph speedA={speedA} speedB={speedB} distance={distance} />
-      </div>
+      </Card>
 
       {/* 🎮 CONTROLS */}
-      <Controls
-        speedA={speedA}
-        setSpeedA={setSpeedA}
-        speedB={speedB}
-        setSpeedB={setSpeedB}
-        isRunning={isRunning}
-        setIsRunning={setIsRunning}
-      />
+      <Card>
+        <Controls
+          speedA={speedA}
+          setSpeedA={setSpeedA}
+          speedB={speedB}
+          setSpeedB={setSpeedB}
+          isRunning={isRunning}
+          setIsRunning={setIsRunning}
+        />
+      </Card>
 
       {/* ⏱ RESULT */}
       <h2 style={{ marginTop: "20px", color: "#00ffcc" }}>
-        ⏱ Time to Collision: {time.toFixed(2)} hours
+        ⏱ Time: {time.toFixed(2)} hours
       </h2>
 
-      {/* WHAT IF MODE */}
+      {/* 💡 WHAT IF */}
       <p style={{ color: "#aaa" }}>
-        👉 Try changing speeds to see real-time effect
+        👉 Try changing speeds and watch real-time effect
       </p>
 
       {/* 📘 SOLUTION */}
-      <div
-        style={{
-          marginTop: "20px",
-          background: "#1e1e1e",
-          padding: "15px",
-          borderRadius: "10px",
-          width: "60%",
-          marginInline: "auto",
-          boxShadow: "0 0 20px rgba(0,255,255,0.2)", // ✅ FIXED
-        }}
-      >
+      <Card>
         <h3>📘 Step-by-Step Solution</h3>
         <p>Distance = {distance}</p>
         <p>
@@ -103,7 +104,7 @@ function App() {
         <p>
           <b>Time = {time.toFixed(2)} hours</b>
         </p>
-      </div>
+      </Card>
     </div>
   );
 }
